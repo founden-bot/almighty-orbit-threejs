@@ -58,6 +58,13 @@ Characters downloaded from Mixamo arrive as separate FBX files (one character Wi
 
 Starting a free trial requires a card (checked with your bank, never charged) and gives 3 credits, enough for your first character. There is no subscription. A model costs 1.5 credits, or grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) (10 credits, 6 models, one-time purchase, prepaid cards accepted, credits never expire).
 
+## Same sample in other engines
+
+- **three.js + Vite:** [almighty-orbit-threejs](https://github.com/founden-bot/almighty-orbit-threejs) ([guide](https://almighty.you/mixamo-three-js))
+- **Babylon.js 9 + Vite:** [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs) ([guide](https://almighty.you/guides/import-animated-glb-babylonjs))
+- **Godot 4:** [almighty-orbit-godot](https://github.com/founden-bot/almighty-orbit-godot) ([guide](https://almighty.you/guides/import-animated-glb-godot))
+- **Unity & Unreal Engine 5:** [Unity FBX/GLB guide](https://almighty.you/guides/import-glb-fbx-unity) and [Unreal Engine 5 FBX/GLB guide](https://almighty.you/guides/import-glb-fbx-unreal-engine)
+
 ## License
 
 MIT. Orbit and the project scripts are original works by Almighty, free to use, modify, and share in your own games and tools.
