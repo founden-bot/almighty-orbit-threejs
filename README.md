@@ -50,10 +50,10 @@ Characters downloaded from Mixamo arrive as separate FBX files (one character Wi
 
 ## Need an original character?
 
-[Almighty Studio](https://almighty.you/?from=threejs&utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) generates textured 3D characters from a text prompt or concept art and downloads as a **Mixamo-ready FBX** (100K triangles, PBR textures embedded inside the file) or a **Web GLB** for three.js.
+[Almighty Studio](https://almighty.you/?from=threejs&utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) generates textured 3D characters from a text prompt or concept art and downloads as a **FBX** (targeting 100K triangles, with PBR textures embedded inside the file) or a **Web GLB** for three.js.
 
 1. Describe your character in an A-pose (or upload concept art) and download the **FBX**.
-2. Auto-rig it in Mixamo and pick the animations your game needs.
+2. Try auto-rigging it in Mixamo and pick the animations your game needs. Use a connected humanoid in a neutral pose without large props or extra limbs; rigging depends on the generated character.
 3. Merge the clips into one GLB with [Mixamo to GLB](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) and drop it into `public/models/`.
 
 Starting a free trial requires a card (checked with your bank, never charged) and gives 3 credits, enough for your first character. There is no subscription. A model costs 1.5 credits, and credit packs start at $5 for 10 credits.
