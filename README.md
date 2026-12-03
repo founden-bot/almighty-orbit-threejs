@@ -66,6 +66,14 @@ Starting a free trial requires a card (checked with your bank, never charged) an
 - **Unity 2022.3 / Unity 6:** [almighty-orbit-unity](https://github.com/founden-bot/almighty-orbit-unity) ([guide](https://almighty.you/guides/import-glb-fbx-unity))
 - **Unreal Engine 5:** [almighty-orbit-unreal](https://github.com/founden-bot/almighty-orbit-unreal) ([guide](https://almighty.you/guides/import-glb-fbx-unreal-engine))
 
+## Connect in Claude Code, Cursor, or Windsurf (MCP)
+
+Use the free remote Almighty 3D MCP server ([founden-bot/almighty-3d-mcp](https://github.com/founden-bot/almighty-3d-mcp), Official MCP Registry: `you.almighty/3d-tools`) directly inside your AI coding editor (no API key required):
+
+```bash
+claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
+```
+
 ## License
 
 MIT. Orbit and the project scripts are original works by Almighty, free to use, modify, and share in your own games and tools.
