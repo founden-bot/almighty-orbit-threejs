@@ -56,7 +56,7 @@ Characters downloaded from Mixamo arrive as separate FBX files (one character Wi
 2. Try auto-rigging it in Mixamo and pick the animations your game needs. Use a connected humanoid in a neutral pose without large props or extra limbs; rigging depends on the generated character.
 3. Merge the clips into one GLB with [Mixamo to GLB](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) and drop it into `public/models/`.
 
-Starting a free trial requires a card (checked with your bank, never charged) and gives 3 credits, enough for your first character. There is no subscription. A model costs 1.5 credits, and credit packs start at $5 for 10 credits.
+Starting a free trial requires a card (checked with your bank, never charged) and gives 3 credits, enough for your first character. There is no subscription. A model costs 1.5 credits, or grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) (10 credits, 6 models, one-time purchase, prepaid cards accepted, credits never expire).
 
 ## License
 
