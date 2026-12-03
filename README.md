@@ -1,0 +1,63 @@
+# Orbit: an animated GLB character in three.js
+
+A minimal, runnable Vite + three.js project with a skinned character and two named animation clips, **Idle** and **Wave**, packed into a single `orbit.glb`. Run it, switch clips with `AnimationMixer`, and swap in your own character.
+
+## Quick start
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL Vite prints. Click **Idle** or **Wave** (or press `1` / `2`), press `Space` to pause, and drag to orbit the camera.
+
+Verify the bundled GLB structure without opening a browser:
+
+```bash
+npm run verify
+```
+
+## What is in it
+
+| File | What it does |
+| --- | --- |
+| `public/models/orbit.glb` | Original skinned character: one mesh, nine-bone skeleton, `Idle` (2.5 s) and `Wave` (2.4 s). |
+| `src/main.js` | Loads `orbit.glb` with `GLTFLoader`, frames `OrbitControls` from the mesh bounds, and plays named clips with `AnimationMixer`. |
+| `index.html` | Minimal canvas and clip switcher toolbar. |
+| `tools/verify-glb.mjs` | Zero-dependency check that the GLB holds a skin, joints, and both named clips. |
+
+The core loader snippet:
+
+```js
+import { AnimationMixer } from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const gltf = await new GLTFLoader().loadAsync("/models/orbit.glb");
+scene.add(gltf.scene);
+
+const mixer = new AnimationMixer(gltf.scene);
+const wave = gltf.animations.find((clip) => clip.name === "Wave");
+if (wave) mixer.clipAction(wave).play();
+```
+
+## Use your own Mixamo character
+
+Characters downloaded from Mixamo arrive as separate FBX files (one character With Skin, and one FBX per animation Without Skin).
+
+1. Merge the character and its animation FBXs into one GLB in your browser with [almighty.you/mixamo-to-glb](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit). Each clip takes the name of its file (for example `Running.fbx` becomes `Running`).
+2. Save the output to `public/models/orbit.glb` (or update the path in `src/main.js`).
+3. Read the full step-by-step guide and download Orbit's source FBX files at [almighty.you/mixamo-three-js](https://almighty.you/mixamo-three-js?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit).
+
+## Need an original character?
+
+[Almighty Studio](https://almighty.you/?from=threejs&utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) generates textured 3D characters from a text prompt or concept art and downloads as a **Mixamo-ready FBX** (100K triangles, PBR textures embedded inside the file) or a **Web GLB** for three.js.
+
+1. Describe your character in an A-pose (or upload concept art) and download the **FBX**.
+2. Auto-rig it in Mixamo and pick the animations your game needs.
+3. Merge the clips into one GLB with [Mixamo to GLB](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) and drop it into `public/models/`.
+
+Starting a free trial requires a card (checked with your bank, never charged) and gives 3 credits, enough for your first character. There is no subscription. A model costs 1.5 credits, and credit packs start at $5 for 10 credits.
+
+## License
+
+MIT. Orbit and the project scripts are original works by Almighty, free to use, modify, and share in your own games and tools.
