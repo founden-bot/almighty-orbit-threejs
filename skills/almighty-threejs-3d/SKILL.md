@@ -52,3 +52,7 @@ scene.add(gltf.scene);
 ```
 
 Frame the model before the first render: compute `new THREE.Box3().setFromObject(gltf.scene)`, move the scene so the box center sits at the origin and its bottom on y = 0, then place the camera at a distance of about 1.6 times the box's largest side.
+
+## Pay-Per-Call AI 3D Generation API ($1.00 USD, HTTP 402)
+
+Generate a fresh textured `.glb` model programmatically without an account or API key via `POST https://almighty.you/api/v1/generate-3d` ($1.00 USD via Stripe MPP Tempo USDC.e or x402 Base USDC; free polling at `GET /api/v1/generate-3d/{id}` until `status === "success"`; OpenAPI spec `https://almighty.you/openapi.json`).
