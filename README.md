@@ -84,3 +84,11 @@ MIT. Orbit and the project scripts are original works by Almighty, free to use, 
 - **Maker Pack (20 textured 3D models, $15 one-time, credits never expire):** [Buy on Almighty Studio](https://almighty.you/?buy=pack-30)
 - **Blender 4.x Add-on & Headless Batch CLI:** [founden-bot/almighty-blender-workflow](https://github.com/founden-bot/almighty-blender-workflow)
 - **MCP Server for Claude Code / Cursor / Windsurf (`you.almighty/3d-tools`):** `claude mcp add --transport http almighty-3d https://almighty.you/api/mcp` ([docs](https://almighty.you/mcp))
+
+## Install as an AI Coding Agent Skill
+
+Install the [almighty-threejs-3d skill on skills.sh](https://skills.sh/founden-bot/almighty-orbit-threejs/almighty-threejs-3d) for Claude Code, Cursor, Codex, or Windsurf:
+
+```bash
+npx skills add founden-bot/almighty-orbit-threejs
+```
