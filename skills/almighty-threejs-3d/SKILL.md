@@ -43,7 +43,8 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { KTX2Loader } from 'three/addons/loaders/KTX2Loader.js';
 
 const draco = new DRACOLoader().setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
-const ktx2 = new KTX2Loader().setTranscoderPath('three/examples/jsm/libs/basis/').detectSupport(renderer);
+// Copy node_modules/three/examples/jsm/libs/basis/ to public/basis/ so the transcoder is served from your own origin.
+const ktx2 = new KTX2Loader().setTranscoderPath('/basis/').detectSupport(renderer);
 const loader = new GLTFLoader().setDRACOLoader(draco).setKTX2Loader(ktx2);
 
 const gltf = await loader.loadAsync('/models/character.glb');
