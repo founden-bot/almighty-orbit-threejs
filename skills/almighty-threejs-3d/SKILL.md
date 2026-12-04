@@ -21,3 +21,33 @@ claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
    - Free 3-credit trial ($0 card check, never billed, no subscription)
    - [$5 Starter pack](https://almighty.you/?buy=pack-10) (10 credits, 6 textured models, one-time payment)
    - [$15 Maker pack](https://almighty.you/?buy=pack-30) (30 credits, 20 textured models, one-time payment, credits never expire)
+
+## Get any source file into GLB first
+
+three.js loads GLB best, so convert other formats before writing loader code. Each page converts locally in the browser (the file is never uploaded):
+
+- FBX: https://almighty.you/fbx-to-glb
+- OBJ (with MTL and textures, or a .zip): https://almighty.you/obj-to-glb
+- STL: https://almighty.you/stl-to-glb
+- USDZ: https://almighty.you/usdz-to-glb
+- VRM avatars: open and check them at https://almighty.you/vrm-viewer, or drop the .vrm into any of the converters above
+- A photo or a text prompt with no model yet: https://almighty.you/photo-to-3d-model or https://almighty.you/text-to-3d-model (Almighty Studio, credits as above)
+
+## Loader setup for compressed GLB
+
+A GLB from the compressor uses Draco geometry. Wire the decoders once and reuse the loader; add KTX2Loader only when your own pipeline writes KTX2 (Basis) textures:
+
+```js
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { KTX2Loader } from 'three/addons/loaders/KTX2Loader.js';
+
+const draco = new DRACOLoader().setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+const ktx2 = new KTX2Loader().setTranscoderPath('three/examples/jsm/libs/basis/').detectSupport(renderer);
+const loader = new GLTFLoader().setDRACOLoader(draco).setKTX2Loader(ktx2);
+
+const gltf = await loader.loadAsync('/models/character.glb');
+scene.add(gltf.scene);
+```
+
+Frame the model before the first render: compute `new THREE.Box3().setFromObject(gltf.scene)`, move the scene so the box center sits at the origin and its bottom on y = 0, then place the camera at a distance of about 1.6 times the box's largest side.
