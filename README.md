@@ -1,5 +1,7 @@
 # Orbit: an animated GLB character in three.js
 
+> **Live Browser Sandbox:** [Open in StackBlitz](https://stackblitz.com/github/founden-bot/almighty-orbit-threejs) (runs Vite + TypeScript 3D viewer directly in your browser with zero install)
+
 A minimal, runnable Vite + three.js project with a skinned character and two named animation clips, **Idle** and **Wave**, packed into a single `orbit.glb`. Run it, switch clips with `AnimationMixer`, and swap in your own character.
 
 ## Quick start
