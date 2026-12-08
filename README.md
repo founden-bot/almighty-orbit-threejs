@@ -116,3 +116,9 @@ Need to inspect, convert, or optimize a 3D model locally in your browser (zero s
 - **[Blender .blend to GLB](https://almighty.you/blend-to-glb)** & **[Source .mdl to GLB](https://almighty.you/mdl-to-glb)**: Open native `.blend` and `.mdl` files right in the browser
 - **[GLB Texture Extractor](https://almighty.you/glb-texture-extractor)**: Inspect and export embedded PBR maps as PNG or ZIP
 - **[All 120+ Free Browser 3D Tools](https://almighty.you/tools)**: CAD (STEP/IGES), 3MF, STL splitter/repair/merger, VRM/PMX avatar tools, and 3D printing calculators
+
+## Performance & Pipeline Guides
+
+- [GLB Compression, Draco, WebP & CDN Hosting for Three.js and Babylon.js](https://almighty.you/blog/glb-compression-draco-webp-and-cdn-hosting-for-threejs-and-babylonjs)
+- [Where to Get Game-Ready 3D Characters, Animations & PBR Textures](https://almighty.you/blog/where-to-get-game-ready-3d-characters-animations-and-pbr-textures)
+- [3D Model File Size & WebGL Load-Time Calculator](https://almighty.you/3d-model-file-size-calculator) | [Polygon Budget Calculator](https://almighty.you/polygon-budget-calculator) | [PBR Texture Previewer](https://almighty.you/pbr-texture-previewer)
