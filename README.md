@@ -132,3 +132,8 @@ All tools below run 100% client-side in your browser with no account and no serv
 - [PBR Texture Previewer](https://almighty.you/pbr-texture-previewer) - Inspect Albedo, Normal, Roughness, Metallic, and AO maps on real-time 3D primitives.
 - [Normal Map Generator](https://almighty.you/normal-map-generator) & [Seamless Texture Generator](https://almighty.you/seamless-texture-generator) - Create Sobel/Scharr tangent-space normal maps and tileable textures locally.
 - [FBX Texture Embedder](https://almighty.you/fbx-embed-textures) & [GLB Draco Compressor](https://almighty.you/glb-compressor) - Pack loose textures inside binary FBX 7.4 or shrink GLBs by 60 to 90 percent for web and mobile.
+
+## Workflow Comparisons
+- [Mixamo Alternative (2026): Multi-Clip GLB Merging, Root Motion Removal & Physics Rigging](https://almighty.you/mixamo-alternative)
+- [Spline 3D Alternative: Local GLB, USDZ & Three.js Pipelines Without a Monthly Seat](https://almighty.you/spline-alternative)
+- [Sketchfab Alternative: Free Zero-Upload Browser 3D Model Viewer](https://almighty.you/sketchfab-alternative)
