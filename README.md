@@ -137,3 +137,6 @@ All tools below run 100% client-side in your browser with no account and no serv
 - [Mixamo Alternative (2026): Multi-Clip GLB Merging, Root Motion Removal & Physics Rigging](https://almighty.you/mixamo-alternative)
 - [Spline 3D Alternative: Local GLB, USDZ & Three.js Pipelines Without a Monthly Seat](https://almighty.you/spline-alternative)
 - [Sketchfab Alternative: Free Zero-Upload Browser 3D Model Viewer](https://almighty.you/sketchfab-alternative)
+
+## Performance Guide
+- [Optimize GLB Models for Three.js, React Three Fiber & Babylon.js](https://almighty.you/guides/optimize-glb-for-threejs-web-performance) - Cut 40 MB GLBs under 1 MB with Draco compression, 1024px WebP textures, ORM channel packing, and browser-based [GLB Compressor](https://almighty.you/glb-compressor).
