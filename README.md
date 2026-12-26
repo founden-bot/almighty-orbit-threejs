@@ -58,7 +58,7 @@ Characters downloaded from Mixamo arrive as separate FBX files (one character Wi
 2. Try auto-rigging it in Mixamo and pick the animations your game needs. Use a connected humanoid in a neutral pose without large props or extra limbs; rigging depends on the generated character.
 3. Merge the clips into one GLB with [Mixamo to GLB](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) and drop it into `public/models/`.
 
-Starting a free trial requires a card (checked with your bank, never charged) and gives 3 credits, enough for your first character. There is no subscription. A model costs 1.5 credits, or grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) (10 credits, 6 models, one-time purchase, prepaid cards accepted, credits never expire).
+Generate a textured 3D model with no signup for **$2 only if you keep it** ([Photo to 3D](https://almighty.you/photo-to-3d-model?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit)), a rigged animated character for **$5** (or 4 for $15 / 10 for $30 at [Game Characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit)), or grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=threejs-orbit) (3 models, one-time purchase, credits never expire).
 
 ## Same sample in other engines
 
@@ -159,7 +159,7 @@ Generate rigged GLB characters, textured props, or VRM avatars for Three.js and 
 - **Rigged 65-bone animated GLB character ($5, 10 moves):** [almighty.you/game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs)
 - **Text or photo to textured Web GLB ($2):** [almighty.you/ai-3d-model-generator](https://almighty.you/ai-3d-model-generator?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs)
 - **AI PBR texturing ($2) & AI Animal/Creature Rigging ($2):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs) | [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs)
-- **Repeat-maker credit packs:** [$5 for 6 models / $15 for 20 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs#packs).
+- **Repeat-maker credit packs:** [$5 for 3 models / $15 for 10 models / $50 for 35 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs#packs) (credits never expire).
 
 ## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
 
