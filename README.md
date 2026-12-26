@@ -163,7 +163,7 @@ Generate rigged GLB characters, textured props, or VRM avatars for Three.js and 
 
 ## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
 
-- **MIT Blender 4.0-5.0 GLB & Mixamo Prep Add-on:** Live Roblox 20K / WebGL 50K triangle audit, Z=0 ground normalize, one-click Draco GLB & embedded-texture FBX export — [download v1.1.0 on GitHub](https://github.com/founden-bot/almighty-blender-workflow/releases/tag/v1.1.0).
+- **MIT Blender 4.0-5.0 GLB & Mixamo Prep Add-on:** Live Roblox 20K / WebGL 50K triangle audit, Z=0 ground normalize, one-click Draco GLB & embedded-texture FBX export — [download v2.0.0 on GitHub](https://github.com/founden-bot/almighty-blender-workflow/releases/tag/v2.0.0).
 - **Custom rigged & animated characters (4 for $15, inspect in 3D before paying):** [almighty.you/game-characters](https://almighty.you/game-characters)
 - **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits never expire):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
 - **Studio monthly rollover plans ($29/mo+) & pay-per-call 3D API:** [almighty.you/studios](https://almighty.you/studios)
