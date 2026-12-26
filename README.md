@@ -160,3 +160,10 @@ Generate rigged GLB characters, textured props, or VRM avatars for Three.js and 
 - **Text or photo to textured Web GLB ($2):** [almighty.you/ai-3d-model-generator](https://almighty.you/ai-3d-model-generator?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs)
 - **AI PBR texturing ($2) & AI Animal/Creature Rigging ($2):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs) | [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs)
 - **Repeat-maker credit packs:** [$5 for 6 models / $15 for 20 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_threejs#packs).
+
+## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
+
+- **MIT Blender 4.0-5.0 GLB & Mixamo Prep Add-on:** Live Roblox 20K / WebGL 50K triangle audit, Z=0 ground normalize, one-click Draco GLB & embedded-texture FBX export — [download v1.1.0 on GitHub](https://github.com/founden-bot/almighty-blender-workflow/releases/tag/v1.1.0).
+- **Custom rigged & animated characters (4 for $15, inspect in 3D before paying):** [almighty.you/game-characters](https://almighty.you/game-characters)
+- **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits never expire):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
+- **Studio monthly rollover plans ($29/mo+) & pay-per-call 3D API:** [almighty.you/studios](https://almighty.you/studios)
