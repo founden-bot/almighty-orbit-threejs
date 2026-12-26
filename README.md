@@ -167,3 +167,9 @@ Generate rigged GLB characters, textured props, or VRM avatars for Three.js and 
 - **Custom rigged & animated characters (4 for $15, inspect in 3D before paying):** [almighty.you/game-characters](https://almighty.you/game-characters)
 - **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits never expire):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
 - **Studio monthly rollover plans ($29/mo+) & pay-per-call 3D API:** [almighty.you/studios](https://almighty.you/studios)
+
+## Character Turnaround Sheets, 3D Chibis & Craft Pattern Makers (Preview First, $5)
+
+- [Character Turnaround Sheet (Front, Side, Back) + Rigged 3D](https://almighty.you/character-turnaround-sheet) ([日本語](https://almighty.you/ja/character-turnaround-sheet) | [한국어](https://almighty.you/ko/character-turnaround-sheet) | [繁體中文](https://almighty.you/zh-tw/character-turnaround-sheet))
+- [3D Chibi Maker](https://almighty.you/chibi-maker) (rigged GLB, FBX & VRM with eye blinks and lip-sync)
+- [Plush Sewing Pattern Maker](https://almighty.you/plush-pattern-maker) (open-source ARAP unfolder: [founden-bot/mesh-to-plush-pattern](https://github.com/founden-bot/mesh-to-plush-pattern))
