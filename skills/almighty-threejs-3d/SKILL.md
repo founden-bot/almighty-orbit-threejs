@@ -19,8 +19,8 @@ claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
 2. **Pull verified loader code:** Call `get_engine_import_code(engine="threejs")` via MCP or read the [three.js Import Guide](https://almighty.you/mixamo-three-js).
 3. **Generate original textured 3D models:** Call `prepare_studio_3d_prompt` with `engine="threejs"` and open [Almighty Studio](https://almighty.you/?from=threejs-skill):
    - Free 3-credit trial ($0 card check, never billed, no subscription)
-   - [$5 Starter pack](https://almighty.you/?buy=pack-10) (10 credits, 6 textured models, one-time payment)
-   - [$15 Maker pack](https://almighty.you/?buy=pack-30) (30 credits, 20 textured models, one-time payment, credits never expire)
+   - [$5 Starter pack](https://almighty.you/?buy=pack-10) (10 credits, 3 textured models, one-time payment)
+   - [$15 Maker pack](https://almighty.you/?buy=pack-30) (30 credits, 10 textured models, one-time payment, credits valid for 12 months)
 
 ## Get any source file into GLB first
 
