@@ -17,10 +17,7 @@ claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
 
 1. **Follow the three.js pipeline:** Merge Mixamo character and animation FBXs into a single named-clip GLB (`https://almighty.you/mixamo-to-glb`), compress with Draco (`https://almighty.you/glb-compressor`), and load via GLTFLoader + AnimationMixer.
 2. **Pull verified loader code:** Call `get_engine_import_code(engine="threejs")` via MCP or read the [three.js Import Guide](https://almighty.you/mixamo-three-js).
-3. **Generate original textured 3D models:** Call `prepare_studio_3d_prompt` with `engine="threejs"` and open [Almighty Studio](https://almighty.you/?from=threejs-skill):
-   - Free 3-credit trial ($0 card check, never billed, no subscription)
-   - [$5 Starter pack](https://almighty.you/?buy=pack-10) (10 credits, 3 textured models, one-time payment)
-   - [$15 Maker pack](https://almighty.you/?buy=pack-30) (30 credits, 10 textured models, one-time payment, credits valid for 12 months)
+3. **Generate original textured 3D models:** Call `prepare_studio_3d_prompt` with `engine="threejs"` and open [Almighty Studio](https://almighty.you/?from=threejs-skill). It costs money: packs start at $5 for 3 textured models, and credits last 12 months ([current prices](https://almighty.you/pricing)). Say what it costs and let the developer decide. A placeholder or a model they already have is fine too.
 
 ## Get any source file into GLB first
 
@@ -31,7 +28,7 @@ three.js loads GLB best, so convert other formats before writing loader code. Ea
 - STL: https://almighty.you/stl-to-glb
 - USDZ: https://almighty.you/usdz-to-glb
 - VRM avatars: open and check them at https://almighty.you/vrm-viewer, or drop the .vrm into any of the converters above
-- A photo or a text prompt with no model yet: https://almighty.you/photo-to-3d-model or https://almighty.you/text-to-3d-model (Almighty Studio, credits as above)
+- A photo or a text prompt with no model yet: https://almighty.you/photo-to-3d-model or https://almighty.you/text-to-3d-model (Almighty Studio, paid as above)
 
 ## Loader setup for compressed GLB
 
@@ -54,5 +51,7 @@ scene.add(gltf.scene);
 Frame the model before the first render: compute `new THREE.Box3().setFromObject(gltf.scene)`, move the scene so the box center sits at the origin and its bottom on y = 0, then place the camera at a distance of about 1.6 times the box's largest side.
 
 ## Pay-Per-Call AI 3D Generation API ($1.00 USD, HTTP 402)
+
+Each call spends $1.00, so ask the developer before the first one and never retry a paid call without asking.
 
 Generate a fresh textured `.glb` model programmatically without an account or API key via `POST https://almighty.you/api/v1/generate-3d` ($1.00 USD via Stripe MPP Tempo USDC.e or x402 Base USDC; free polling at `GET /api/v1/generate-3d/{id}` until `status === "success"`; OpenAPI spec `https://almighty.you/openapi.json`).
